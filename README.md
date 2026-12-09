@@ -19,10 +19,10 @@ A Flutter SDK for creating and handling dynamic links with ULink, similar to Bra
 
 ULink ships native SDKs for every major mobile platform:
 
-- **iOS** — [`ULinkSDK`](https://docs.ulink.ly/getting-started/ios) (CocoaPods + SPM)
-- **Android** — [`ly.ulink:ulink-sdk`](https://docs.ulink.ly/getting-started/android) (Maven Central)
-- **Flutter** — [`flutter_ulink_sdk`](https://docs.ulink.ly/getting-started/flutter) (pub.dev)
-- **React Native / Expo** — [`@ulinkly/react-native`](https://docs.ulink.ly/getting-started/react-native) (npm)
+- **iOS** — [`ULinkSDK`](https://docs.ulink.ly/getting-started/ios?utm_source=pubdev&utm_medium=readme&utm_campaign=sdk-flutter) (CocoaPods + SPM)
+- **Android** — [`ly.ulink:ulink-sdk`](https://docs.ulink.ly/getting-started/android?utm_source=pubdev&utm_medium=readme&utm_campaign=sdk-flutter) (Maven Central)
+- **Flutter** — [`flutter_ulink_sdk`](https://docs.ulink.ly/getting-started/flutter?utm_source=pubdev&utm_medium=readme&utm_campaign=sdk-flutter) (pub.dev)
+- **React Native / Expo** — [`@ulinkly/react-native`](https://docs.ulink.ly/getting-started/react-native?utm_source=pubdev&utm_medium=readme&utm_campaign=sdk-flutter) (npm)
 
 ## Features
 
@@ -44,7 +44,7 @@ Using Claude Code, Cursor, Codex, or another AI coding agent? Install the ULink 
 npx skills add https://ulink.ly
 ```
 
-Then ask your assistant to **"setup ulink"** — it'll detect your Flutter project, configure your ULink dashboard, edit `pubspec.yaml`/`AndroidManifest.xml`/`Info.plist`, and verify the integration. Works with 50+ AI agents via the [open agent-skills CLI](https://github.com/vercel-labs/skills). [Learn more →](https://docs.ulink.ly/getting-started/ai-setup)
+Then ask your assistant to **"setup ulink"** — it'll detect your Flutter project, configure your ULink dashboard, edit `pubspec.yaml`/`AndroidManifest.xml`/`Info.plist`, and verify the integration. Works with 50+ AI agents via the [open agent-skills CLI](https://github.com/vercel-labs/skills). [Learn more →](https://docs.ulink.ly/getting-started/ai-setup?utm_source=pubdev&utm_medium=readme&utm_campaign=sdk-flutter)
 
 ## Installation
 
@@ -61,7 +61,7 @@ dependencies:
 
 Before setting up your mobile apps, you need to configure your project in the ULink dashboard:
 
-1. Visit the [ULink website](https://ulink.ly) to register for an account and create a project
+1. Visit the [ULink website](https://ulink.ly/?utm_source=pubdev&utm_medium=readme&utm_campaign=sdk-flutter) to register for an account and create a project
 2. Reserve your subdomain on shared.ly through the ULink service
 
 #### Android Configuration
@@ -149,7 +149,7 @@ Note: The domain configuration including required files in the `.well-known` dir
 
 Note: The domain configuration including required files in the `.well-known` directory is automatically handled when you register your subdomain on shared.ly through the ULink service.
 
-To check those files, use the free [AASA validator](https://ulink.ly/tools/apple-app-site-association-validator) (iOS) and [assetlinks.json validator](https://ulink.ly/tools/assetlinks-validator) (Android). To check a link end to end, use the [deep link tester](https://ulink.ly/tools/deep-link-tester).
+To check those files, use the free [AASA validator](https://ulink.ly/tools/apple-app-site-association-validator?utm_source=pubdev&utm_medium=readme&utm_campaign=sdk-flutter) (iOS) and [assetlinks.json validator](https://ulink.ly/tools/assetlinks-validator?utm_source=pubdev&utm_medium=readme&utm_campaign=sdk-flutter) (Android). To check a link end to end, use the [deep link tester](https://ulink.ly/tools/deep-link-tester?utm_source=pubdev&utm_medium=readme&utm_campaign=sdk-flutter).
 
 ### 3. Flutter SDK Initialization
 
@@ -260,7 +260,7 @@ if (unifiedResponse.success) {
 
 ### Idempotent Link Creation
 
-Pass `externalId` to avoid creating duplicates when the same share button is tapped repeatedly. ULink scopes the key to your project — repeat calls return the existing link instead of creating a new one. See the [docs](https://docs.ulink.ly/create-links/idempotent-link-creation) for full semantics.
+Pass `externalId` to avoid creating duplicates when the same share button is tapped repeatedly. ULink scopes the key to your project — repeat calls return the existing link instead of creating a new one. See the [docs](https://docs.ulink.ly/create-links/idempotent-link-creation?utm_source=pubdev&utm_medium=readme&utm_campaign=sdk-flutter) for full semantics.
 
 ```dart
 final response = await ULink.instance.createLink(
